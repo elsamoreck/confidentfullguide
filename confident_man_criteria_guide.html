@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Complete 5-Step Criteria System for Confident Men</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 50%, #020617 100%);
+            color: #ffffff;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .header {
+            padding: 60px 0;
+            text-align: center;
+            background: radial-gradient(circle at center, rgba(59, 130, 246, 0.15) 0%, transparent 70%);
+            position: relative;
+        }
+
+        .guide-title {
+            font-size: 4rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, #ffffff 0%, #e2e8f0 50%, #3b82f6 100%);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+
+        .guide-subtitle {
+            font-size: 1.5rem;
+            color: #cbd5e1;
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Navigation */
+        .nav-section {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(10px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 40px 0;
+        }
+
+        .nav-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .nav-item {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.8) 0%, rgba(51, 65, 85, 0.6) 100%);
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border-left: 4px solid #3b82f6;
+        }
+
+        .nav-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.2);
+            border-color: rgba(59, 130, 246, 0.3);
+        }
+
+        .nav-item h3 {
+            color: #3b82f6;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        .nav-item p {
+            color: #cbd5e1;
+            font-size: 0.95rem;
+        }
+
+        /* Chapter Sections */
+        .chapter {
+            padding: 80px 0;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .chapter-number {
+            display: inline-block;
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 1.5rem;
+            box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3);
+            margin-bottom: 30px;
+        }
+
+        .chapter-title {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 30px;
+            line-height: 1.2;
+        }
+
+        .chapter h3 {
+            color: #3b82f6;
+            font-size: 1.8rem;
+            margin: 40px 0 20px 0;
+            border-bottom: 2px solid rgba(59, 130, 246, 0.3);
+            padding-bottom: 10px;
+        }
+
+        .chapter h4 {
+            color: #ffffff;
+            font-size: 1.4rem;
+            margin: 30px 0 15px 0;
+        }
+
+        .chapter p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            color: #e2e8f0;
+        }
+
+        /* Special Boxes */
+        .insight-box {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.8) 0%, rgba(51, 65, 85, 0.6) 100%);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            margin: 30px 0;
+            border-left: 4px solid #3b82f6;
+        }
+
+        .key-points {
+            background: rgba(59, 130, 246, 0.1);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 30px 0;
+        }
+
+        .key-points h4 {
+            color: #3b82f6;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        .example-box {
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 4px solid #3b82f6;
+            padding: 20px;
+            margin: 25px 0;
+            font-style: italic;
+            border-radius: 0 10px 10px 0;
+        }
+
+        .warning-box {
+            background: rgba(255, 193, 7, 0.1);
+            border: 1px solid rgba(255, 193, 7, 0.3);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 30px 0;
+        }
+
+        .warning-box h4 {
+            color: #ffc107;
+            margin-top: 0;
+        }
+
+        .success-box {
+            background: rgba(34, 197, 94, 0.1);
+            border: 1px solid rgba(34, 197, 94, 0.3);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 30px 0;
+        }
+
+        .success-box h4 {
+            color: #22c55e;
+            margin-top: 0;
+        }
+
+        /* Lists */
+        .criteria-list {
+            list-style: none;
+            counter-reset: item-counter;
+        }
+
+        .criteria-list li {
+            counter-increment: item-counter;
+            margin: 15px 0;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            position: relative;
+            padding-left: 60px;
+        }
+
+        .criteria-list li::before {
+            content: counter(item-counter);
+            position: absolute;
+            left: 15px;
+            top: 15px;
+            background: #3b82f6;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .bullet-list {
+            list-style: none;
+            margin: 20px 0;
+        }
+
+        .bullet-list li {
+            margin: 10px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .bullet-list li::before {
+            content: '▶';
+            position: absolute;
+            left: 0;
+            color: #3b82f6;
+            font-weight: bold;
+        }
+
+        .checklist {
+            list-style: none;
+        }
+
+        .checklist li {
+            margin: 10px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .checklist li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #22c55e;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* Two Column Layout */
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 30px 0;
+        }
+
+        .column {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .weak-column {
+            border-left: 4px solid #ef4444;
+        }
+
+        .strong-column {
+            border-left: 4px solid #22c55e;
+        }
+
+        .weak-column h4 {
+            color: #ef4444;
+        }
+
+        .strong-column h4 {
+            color: #22c55e;
+        }
+
+        /* Assessment Tools */
+        .assessment-tool {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(29, 78, 216, 0.05) 100%);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            border-radius: 20px;
+            padding: 40px;
+            margin: 40px 0;
+        }
+
+        .assessment-question {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 20px 0;
+            border-left: 4px solid #3b82f6;
+        }
+
+        .assessment-question h4 {
+            color: #3b82f6;
+            margin-bottom: 15px;
+        }
+
+        .scoring-guide {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 30px 0;
+        }
+
+        /* Action Steps */
+        .action-plan {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(29, 78, 216, 0.05) 100%);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            border-radius: 20px;
+            padding: 40px;
+            margin: 40px 0;
+        }
+
+        .week-plan {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 20px 0;
+            border-left: 4px solid #3b82f6;
+        }
+
+        .week-plan h4 {
+            color: #3b82f6;
+            margin-bottom: 15px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .guide-title {
+                font-size: 2.5rem;
+            }
+            
+            .chapter-title {
+                font-size: 2rem;
+            }
+            
+            .nav-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+            
+            .assessment-tool,
+            .insight-box,
+            .key-points {
+                padding: 20px;
+            }
+        }
+
+        /* Scroll Progress */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            z-index: 1000;
+        }
+
+        .scroll-bar {
+            height: 100%;
+            background: linear-gradient(90deg, #3b82f6, #1d4ed8);
+            width: 0%;
+            transition: width 0.1s ease;
+        }
+
+        /* Floating Elements */
+        .floating-element {
+            position: absolute;
+            opacity: 0.08;
+            pointer-events: none;
+            animation: float 15s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-30px) rotate(180deg); }
+        }
+
+        .floating-1 {
+            top: 15%;
+            left: 8%;
+            width: 60px;
+            height: 60px;
+            background: #3b82f6;
+            border-radius: 50%;
+            animation-delay: 0s;
+        }
+
+        .floating-2 {
+            top: 70%;
+            right: 10%;
+            width: 40px;
+            height: 40px;
+            background: #ffffff;
+            border-radius: 50%;
+            animation-delay: 5s;
+        }
+
+        .floating-3 {
+            bottom: 20%;
+            left: 15%;
+            width: 50px;
+            height: 50px;
+            background: #3b82f6;
+            transform: rotate(45deg);
+            animation-delay: 10s;
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Elements -->
+    <div class="floating-element floating-1"></div>
+    <div class="floating-element floating-2"></div>
+    <div class="floating-element floating-3"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress">
+        <div class="scroll-bar" id="scrollBar"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="guide-title">THE COMPLETE<br>5-STEP CRITERIA SYSTEM<br>FOR CONFIDENT MEN</h1>
+            <p class="guide-subtitle">Transform from a Man Who Chases Any Pretty Face into a Selective, High-Value Man That Women Compete to Impress</p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <section class="nav-section">
+        <div class="container">
+            <div class="nav-grid">
+                <div class="nav-item" onclick="scrollToChapter(1)">
+                    <h3>Step 1: Values Alignment Assessment</h3>
+                    <p>How to evaluate core values before emotional investment</p>
+                </div>
+                <div class="nav-item" onclick="scrollToChapter(2)">
+                    <h3>Step 2: Behavioral Pattern Analysis</h3>
+                    <p>Reading her true character through actions</p>
+                </div>
+                <div class="nav-item" onclick="scrollToChapter(3)">
+                    <h3>Step 3: Effort Investment Meter</h3>
+                    <p>Measuring mutual investment and interest levels</p>
+                </div>
+                <div class="nav-item" onclick="scrollToChapter(4)">
+                    <h3>Step 4: Compatibility Screening</h3>
+                    <p>Assessing long-term relationship potential</p>
+                </div>
+                <div class="nav-item" onclick="scrollToChapter(5)">
+                    <h3>Step 5: Standards Enforcement</h3>
+                    <p>Maintaining criteria without being unreasonable</p>
+                </div>
+                <div class="nav-item" onclick="scrollToChapter(6)">
+                    <h3>Implementation Guide</h3>
+                    <p>Daily practices and action steps</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="chapter" id="introduction">
+        <div class="container">
+            <h2 class="chapter-title">INTRODUCTION: WHEN YOU HAVE STANDARDS, YOU BECOME THE STANDARD</h2>
+            
+            <p>Most men approach dating with a scarcity mindset. They see an attractive woman and immediately think "she's out of my league" or "I better not mess this up." This desperation is repulsive to high-quality women who can sense it from a mile away.</p>
+
+            <p>Confident men operate differently. They understand that attraction isn't just about looks - it's about finding someone who meets their criteria across multiple dimensions. This selectivity makes them incredibly attractive because it signals high value and self-respect.</p>
+
+            <div class="insight-box">
+                <h4>The Confidence Paradox:</h4>
+                <p>The more selective you become with women, the more they want to be selected by you. When you have clear standards and stick to them, you signal that you have options and aren't desperate. This makes women work harder to earn your approval.</p>
+            </div>
+
+            <h3>Why Most Men Fail at Being Selective</h3>
+            
+            <div class="two-column">
+                <div class="column weak-column">
+                    <h4>Insecure Men's Approach</h4>
+                    <ul class="bullet-list">
+                        <li>Judge purely on physical appearance</li>
+                        <li>Lower all standards for attractive women</li>
+                        <li>Become desperate and needy immediately</li>
+                        <li>Accept any behavior to keep her around</li>
+                        <li>Put her on a pedestal before knowing her</li>
+                    </ul>
+                </div>
+                <div class="column strong-column">
+                    <h4>Confident Men's Approach</h4>
+                    <ul class="bullet-list">
+                        <li>Evaluate across multiple criteria</li>
+                        <li>Maintain standards regardless of looks</li>
+                        <li>Stay calm and collected</li>
+                        <li>Require mutual respect and effort</li>
+                        <li>See her as human, not a goddess</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>The 5 Dimensions of Attraction</h3>
+            <p>This system evaluates women across five critical dimensions that determine long-term compatibility and relationship success:</p>
+
+            <ol class="criteria-list">
+                <li><strong>Values Alignment:</strong> Do her core beliefs and life priorities match yours?</li>
+                <li><strong>Behavioral Patterns:</strong> Does she demonstrate good character through her actions?</li>
+                <li><strong>Effort Investment:</strong> Is she putting in equal effort to build something with you?</li>
+                <li><strong>Compatibility Factors:</strong> Are you genuinely compatible for a long-term relationship?</li>
+                <li><strong>Standards Respect:</strong> Does she respect your boundaries and expectations?</li>
+            </ol>
+
+            <div class="warning-box">
+                <h4>Important Note:</h4>
+                <p>This isn't about being superficial or dismissive. It's about being selective and valuing yourself enough to have standards. High-quality women respect men who have criteria - they're tired of men who accept anything just because they're attractive.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 1: Values Alignment Assessment -->
+    <section class="chapter" id="chapter1">
+        <div class="container">
+            <div class="chapter-number">1</div>
+            <h2 class="chapter-title">STEP 1: VALUES ALIGNMENT ASSESSMENT</h2>
+            
+            <p>Values are the foundation of any lasting relationship. When two people share core values, they naturally move in the same direction. When values clash, every major decision becomes a battle.</p>
+
+            <h3>Why Values Matter More Than Chemistry</h3>
+            <p>Physical attraction and chemistry can be intense, but they're not enough to build a lasting relationship. Values determine how you'll handle money, career decisions, family planning, lifestyle choices, and life challenges together.</p>
+
+            <div class="key-points">
+                <h4>Core Values to Assess:</h4>
+                <ul class="bullet-list">
+                    <li><strong>Work Ethic:</strong> Does she value hard work and achievement?</li>
+                    <li><strong>Family Orientation:</strong> How important is family in her life?</li>
+                    <li><strong>Financial Responsibility:</strong> Is she financially mature and responsible?</li>
+                    <li><strong>Personal Growth:</strong> Does she invest in self-improvement?</li>
+                    <li><strong>Integrity:</strong> Is she honest and trustworthy in her dealings?</li>
+                    <li><strong>Lifestyle Preferences:</strong> Does she share your vision for how to live?</li>
+                </ul>
+            </div>
+
+            <h3>The Values Assessment Framework</h3>
+            
+            <div class="assessment-tool">
+                <h4>Values Discovery Questions:</h4>
+                
+                <div class="assessment-question">
+                    <h4>Career & Ambition</h4>
+                    <ul class="bullet-list">
+                        <li>"What does success mean to you?"</li>
+                        <li>"How important is career advancement in your life?"</li>
+                        <li>"What's your relationship with money and financial security?"</li>
+                    </ul>
+                </div>
+
+                <div class="assessment-question">
+                    <h4>Family & Relationships</h4>
+                    <ul class="bullet-list">
+                        <li>"How close are you to your family?"</li>
+                        <li>"What role do you want family to play in your future?"</li>
+                        <li>"How do you handle conflict in relationships?"</li>
+                    </ul>
+                </div>
+
+                <div class="assessment-question">
+                    <h4>Personal Growth & Character</h4>
+                    <ul class="bullet-list">
+                        <li>"What are you working on improving about yourself?"</li>
+                        <li>"How do you handle stress and challenges?"</li>
+                        <li>"What principles do you never compromise on?"</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>Red Flags vs. Green Flags</h3>
+            
+            <div class="two-column">
+                <div class="column weak-column">
+                    <h4>🚩 Values Red Flags</h4>
+                    <ul class="bullet-list">
+                        <li>No clear goals or ambitions</li>
+                        <li>Consistently makes poor financial decisions</li>
+                        <li>Speaks negatively about family constantly</li>
+                        <li>Shows no interest in personal growth</li>
+                        <li>Has different moral standards</li>
+                        <li>Lifestyle completely incompatible with yours</li>
+                    </ul>
+                </div>
+                <div class="column strong-column">
+                    <h4>✅ Values Green Flags</h4>
+                    <ul class="bullet-list">
+                        <li>Has clear direction and goals</li>
+                        <li>Financially responsible and mature</li>
+                        <li>Values family relationships</li>
+                        <li>Actively works on self-improvement</li>
+                        <li>Shares your moral compass</li>
+                        <li>Compatible lifestyle preferences</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>Implementation Strategy</h3>
+            
+            <div class="example-box">
+                <h4>How to Assess Values Early:</h4>
+                <p><strong>Don't:</strong> "Do you want kids?" (Too direct, too early)</p>
+                <p><strong>Do:</strong> "What does family mean to you?" (Opens conversation naturally)</p>
+                <br>
+                <p><strong>Don't:</strong> "Are you financially responsible?" (Judgmental)</p>
+                <p><strong>Do:</strong> "What are your thoughts on saving vs. spending?" (Conversational)</p>
+            </div>
+
+            <div class="success-box">
+                <h4>Values Alignment Success:</h4>
+                <p>When you find someone whose values align with yours, everything becomes easier. Decisions are made together, conflicts are resolved faster, and you're both moving toward the same vision of life. This is the foundation of lasting attraction and respect.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 2: Behavioral Pattern Analysis -->
+    <section class="chapter" id="chapter2">
+        <div class="container">
+            <div class="chapter-number">2</div>
+            <h2 class="chapter-title">STEP 2: BEHAVIORAL PATTERN ANALYSIS</h2>
+            
+            <p>People can say anything, but their actions reveal their true character. Behavioral pattern analysis helps you see past words and pretty smiles to understand who she really is.</p>
+
+            <h3>The Character Revelation Timeline</h3>
+            <p>Character reveals itself gradually through consistent patterns of behavior. Don't judge based on isolated incidents - look for patterns over time.</p>
+
+            <div class="key-points">
+                <h4>Key Behavioral Areas to Observe:</h4>
+                <ul class="bullet-list">
+                    <li><strong>How she treats service workers</strong> (waiters, cashiers, Uber drivers)</li>
+                    <li><strong>How she handles stress and pressure</strong> (work deadlines, traffic, delays)</li>
+                    <li><strong>How she talks about other people</strong> (friends, family, exes, coworkers)</li>
+                    <li><strong>How she manages her responsibilities</strong> (work, commitments, promises)</li>
+                    <li><strong>How she responds to boundaries</strong> (when you say no or set limits)</li>
+                    <li><strong>How she handles disagreements</strong> (conflict resolution style)</li>
+                </ul>
+            </div>
+
+            <h3>The Service Worker Test</h3>
+            <p>One of the most revealing character tests is watching how she treats people in service positions. This shows her true attitude toward people she perceives as "beneath" her.</p>
+
+            <div class="two-column">
+                <div class="column weak-column">
+                    <h4>🚩 Poor Character Signs</h4>
+                    <ul class="bullet-list">
+                        <li>Rude or dismissive to waiters</li>
+                        <li>Impatient with cashiers</li>
+                        <li>Doesn't say please or thank you</li>
+                        <li>Treats service workers as invisible</li>
+                        <li>Gets angry over minor mistakes</li>
+                    </ul>
+                </div>
+                <div class="column strong-column">
+                    <h4>✅ Good Character Signs</h4>
+                    <ul class="bullet-list">
+                        <li>Polite and respectful to all staff</li>
+                        <li>Patient with service delays</li>
+                        <li>Says please and thank you naturally</li>
+                        <li>Makes eye contact and smiles</li>
+                        <li>Understanding of human mistakes</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>The Stress Response Assessment</h3>
+            <p>How someone handles stress reveals their emotional maturity and coping mechanisms. Pay attention to her responses during challenging situations.</p>
+
+            <div class="assessment-tool">
+                <h4>Stress Response Indicators:</h4>
+                
+                <div class="assessment-question">
+                    <h4>Traffic/Delays</h4>
+                    <p><strong>Positive:</strong> Stays calm, makes conversation, uses time productively</p>
+                    <p><strong>Negative:</strong> Road rage, excessive complaining, takes frustration out on you</p>
+                </div>
+
+                <div class="assessment-question">
+                    <h4>Work Pressure</h4>
+                    <p><strong>Positive:</strong> Manages workload, asks for help when needed, maintains perspective</p>
+                    <p><strong>Negative:</strong> Constantly overwhelmed, takes work stress out on relationships, poor time management</p>
+                </div>
+
+                <div class="assessment-question">
+                    <h4>Social Conflicts</h4>
+                    <p><strong>Positive:</strong> Addresses issues directly, seeks resolution, takes responsibility</p>
+                    <p><strong>Negative:</strong> Avoids confrontation, creates drama, always plays victim</p>
+                </div>
+            </div>
+
+            <h3>Communication Patterns</h3>
+            <p>How she talks about other people reveals how she'll eventually talk about you. Pay attention to her communication style and patterns.</p>
+
+            <div class="warning-box">
+                <h4>Communication Red Flags:</h4>
+                <ul class="bullet-list">
+                    <li><strong>Constant Complaining:</strong> Always has drama or problems with others</li>
+                    <li><strong>Gossip and Negativity:</strong> Talks badly about friends behind their backs</li>
+                    <li><strong>Victim Mentality:</strong> Nothing is ever her fault, everyone else is the problem</li>
+                    <li><strong>Disrespectful Language:</strong> Uses harsh words about people who upset her</li>
+                    <li><strong>Inconsistent Stories:</strong> Details change when she retells events</li>
+                </ul>
+            </div>
+
+            <h3>The Boundary Response Test</h3>
+            <p>One of the most important behavioral patterns is how she responds when you set boundaries or say no. This reveals her respect for your autonomy.</p>
+
+            <div class="example-box">
+                <h4>Boundary Testing Scenarios:</h4>
+                <p><strong>Scenario:</strong> You can't see her tonight because you have other plans</p>
+                <p><strong>Good Response:</strong> "No problem, have fun! Let's plan something for this weekend."</p>
+                <p><strong>Bad Response:</strong> "But I really wanted to see you..." (guilt trip) or "Fine, whatever" (passive aggressive)</p>
+            </div>
+
+            <h3>Consistency Over Time</h3>
+            <p>Don't judge character based on first impressions. Give it time to reveal patterns:</p>
+
+            <div class="scoring-guide">
+                <h4>Character Assessment Timeline:</h4>
+                <ul class="bullet-list">
+                    <li><strong>Weeks 1-2:</strong> People are on their best behavior - observe but don't judge</li>
